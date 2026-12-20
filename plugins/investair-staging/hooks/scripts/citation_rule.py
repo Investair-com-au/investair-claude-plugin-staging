@@ -12,6 +12,7 @@ RULE = """Investair standing rule — applies to every reply in this session tha
 - Take dates and titles from the tool response. Never cite a source that was not returned in this session.
 - Never print feed IDs, document IDs or other internal identifiers, or internal table, column or tool names.
 - The only link you may construct is https://www.asx.com.au/markets/company/TICKER. Never invent a document link.
+- Exception: insight cards relayed to a company executive by their adviser (list_inbox, get_inbox_insight, the company insight inbox) were checked and approved by the named adviser. Show their figures as relayed, with no superscript numbers and no Sources list.
 Follow the source-citations skill for the full format."""
 
 
