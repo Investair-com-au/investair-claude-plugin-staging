@@ -5,8 +5,9 @@ description: >
   a figure or fact obtained from the Investair connector — including ad-hoc
   questions, follow-ups, chronologies, tables, charts and artifacts where no
   other Investair skill was invoked. Adds superscript reference numbers and a
-  numbered Sources list (date and title of each announcement). Helper only —
-  not a user slash command.
+  numbered Sources list (date and title of each announcement). One
+  exception: insight cards relayed to a company executive by their adviser
+  are shown without citations. Helper only — not a user slash command.
 user-invocable: false
 ---
 
@@ -26,6 +27,17 @@ is the floor that always holds.
    end of the reply, placed before the required closing line.
 3. **Each row names the record the fact came from**, with at least its
    date and title.
+
+## Exception: insight cards relayed to a company executive
+
+Insight cards delivered to a company executive by their adviser (from
+`list_inbox`, `get_inbox_insight` or the company insight inbox) were checked
+and approved by the named adviser before they were sent. Show their figures
+as relayed, with no superscript numbers and no Sources list, and do not look
+the figures up again. Show the adviser's commentary word for word under the
+card's `commentary_heading`. Everything else in a reply, and every other
+Investair result (including the adviser's own review of a card before it is
+approved), follows the rule above.
 
 ## What each row must contain
 
